@@ -1,0 +1,11 @@
+[project]
+name = "teams-generator-service"
+version = "0.1.7"
+description = "teams-generator-service"
+readme = "README.md"
+requires-python = ">=3.15"
+dependencies = [
+    "boto3>=1.45.7",
+    "pytest>=9.2.0",
+    "pytest-mock>=3.17.0",
+]
