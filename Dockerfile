@@ -1,4 +1,4 @@
-FROM amazon/aws-lambda-python:3.13
+FROM amazon/aws-lambda-python:3.15
 LABEL authors="japinol"
 
 RUN dnf -y install zip
